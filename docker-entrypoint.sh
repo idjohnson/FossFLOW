@@ -100,10 +100,5 @@ server {
 NGINXCONF
 fi
 
-echo "Debug"
-echo "====================================================="
-cat /etc/nginx/http.d/default.conf
-echo "====================================================="
-
 echo "Starting nginx..."
 nginx -g "daemon off;"
